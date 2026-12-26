@@ -1,0 +1,19 @@
+# Client files hold farmer names and phone numbers: never commit (BRD A.4)
+data/client/
+BOGM_*
+*.zip
+*.csv
+*.xlsx
+!data/public/raw/*.csv
+!data/public/raw/*.xlsx
+# Confidential project documents
+*.pdf
+# Generated and local
+*.parquet
+*.duckdb
+data/build/
+logs/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
