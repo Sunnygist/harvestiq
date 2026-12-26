@@ -39,3 +39,28 @@ Mandi prices will come from public market data (Agmarknet / eNAM published mandi
 2. Mandi / centre name spelling differences between purchase files and public price files - mapping errors possible.
 3. Missing mandi price for some dates - those purchases will be flagged as missing, not assumed.
 4. MSP centre start date not clear in files - volume comparison may need client confirmation of start month.
+
+# Oil Basis - Common Basis for Gate vs Mandi Comparison
+
+Common basis is 42% oil. Before any price comparison, every lot is put on this 42% basis.
+
+For gate lots: Adjusted Price = Actual Gate Price x 42 / Gate Oil %
+For mandi lots: Adjusted Price = Actual Mandi Price x 42 / Mandi Oil %
+
+Mandi lots are treated as tested on arrival at the mill. Their oil % results are taken from the same purchase file. So both gate and mandi lots use their own tested oil % and are then converted to the same 42% basis.
+
+Measure with oil basis applied: Gate vs Mandi difference = Adjusted Gate Price - Adjusted Mandi Price, compared for same mandi and same date window.
+
+Lots with no oil test:
+- If oil % is "nt" or blank: Use 42% as per client rule, flag the row as "nt - assumed 42%", and keep it in comparison with low confidence flag.
+- If oil % is missing and not "nt": Exclude from price comparison, count in Row Accounting as rejected for comparison, and flag as missing oil test. Do not assume a value.
+
+Oil and cake sales are kept as context only. They are not part of the gate vs mandi price comparison measure.
+
+# Decision Log
+1. Common oil basis = 42% for all lots before comparison.
+2. "nt" rule: Use 42% and flag the row.
+3. Mandi lots are tested on arrival at mill, oil % taken from same file.
+4. Lots with no oil test and not "nt" are excluded from comparison and flagged.
+5. Oil and cake sales = context only, not in price comparison.
+6. Adjusted Price formula = Actual Price x 42 / Actual Oil %.
