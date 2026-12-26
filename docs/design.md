@@ -27,3 +27,15 @@ Repo: Sunnygist/harvestiq - Release 1.0
 5. Recalculated total_paid matches source total
 
 Sent to the client for approval : 2026-12-25 (via Odekunle, single point of contact)
+
+# Row Accounting
+Every row from the twelve monthly files will be accounted for. For each month: Input rows = Output rows in fact_gate_purchases + Duplicates removed + Rejected rows. Rejected rows will be logged with reason (missing oil %, missing mandi price, invalid quantity/price). A reconciliation count per file will be kept so no row is lost without a reason.
+
+# Public Market Data Source
+Mandi prices will come from public market data (Agmarknet / eNAM published mandi prices) stored in data/public/raw/. Each price row will keep source, mandi name, and date so the comparison can be traced back to the public source.
+
+# Risks
+1. Rows with "nt" or blank oil % - we will use 42% as confirmed by client and flag those rows, this may affect fair price slightly.
+2. Mandi / centre name spelling differences between purchase files and public price files - mapping errors possible.
+3. Missing mandi price for some dates - those purchases will be flagged as missing, not assumed.
+4. MSP centre start date not clear in files - volume comparison may need client confirmation of start month.
