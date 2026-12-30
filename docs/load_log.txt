@@ -1,0 +1,13 @@
+﻿BOGM_sarson_2025_12.csv file: 197 loaded: 197 difference: 0 unchanged: True
+BOGM_sarson_2026_01.csv file: 377 loaded: 377 difference: 0 unchanged: True
+BOGM_sarson_2026_02.csv file: 572 loaded: 572 difference: 0 unchanged: True
+BOGM_sarson_2026_03.csv file: 560 loaded: 560 difference: 0 unchanged: True
+BOGM_sarson_2026_04.csv file: 645 loaded: 645 difference: 0 unchanged: True
+BOGM_sarson_2026_05.csv file: 697 loaded: 697 difference: 0 unchanged: True
+BOGM_sarson_2026_06.csv file: 550 loaded: 550 difference: 0 unchanged: True
+BOGM_sarson_2026_07.csv file: 399 loaded: 399 difference: 0 unchanged: True
+BOGM_sarson_2026_08.csv file: 216 loaded: 216 difference: 0 unchanged: True
+BOGM_sarson_2026_09.csv file: 112 loaded: 112 difference: 0 unchanged: True
+BOGM_sarson_2026_10.csv file: 53 loaded: 53 difference: 0 unchanged: True
+BOGM_sarson_2026_11.csv file: 90 loaded: 90 difference: 0 unchanged: True
+Total loaded: 4468
