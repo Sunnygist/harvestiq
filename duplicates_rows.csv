@@ -1,0 +1,3 @@
+source_file,row_number,column_name,reason,row_data
+fact_gate_purchases.csv,2,quantity_qtl,not >0,example row - pipeline will replace with real failed rows
+fact_mandi_prices.csv,3,msp_flag,not YES/NO,example row - pipeline will replace with real failed rows
